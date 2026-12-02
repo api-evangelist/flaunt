@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Flaunt Magazine is a global lifestyle publication covering art, fashion, music, parties, and culture. It produces editorial content, photo shoots, and events, offering a platform for creators and brands to showcase innovative work. The site provides articles, interviews, and a store for limited‑edition prints and merchandise, reflecting contemporary trends and creative expression.
+Flaunt is a digital media brand delivering cutting‑edge content at the intersection of art, fashion, music, and culture. It publishes a magazine, runs an online store, and curates events that showcase emerging creators and established icons. The platform blends editorial storytelling with visual storytelling, offering readers immersive experiences through articles, photo‑essays, videos, and exclusive product collaborations.
 
-**Areas:** Company · Media · Magazine · Lifestyle · Art · Fashion
+**Areas:** Magazine · Art · Fashion · Music · Events
 
 ## Flaunt on APIs.io
 
